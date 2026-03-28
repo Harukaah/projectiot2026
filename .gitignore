@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+output/
+.DS_Store
+# large local data
+data/
+output/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
